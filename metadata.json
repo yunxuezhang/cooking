@@ -1,0 +1,5 @@
+{
+  "name": "灵感大厨 - 智能菜谱生成器",
+  "description": "选择你冰箱里的食材，AI大厨为你生成美味食谱，包含营养分析与食用建议。",
+  "requestFramePermissions": []
+}
